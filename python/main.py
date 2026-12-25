@@ -1,10 +1,10 @@
 from flask import Flask,render_template
 
-app = Flask(__name__)
+app = Flask(__name__,template_folder='../templates')
 
 @app.route('/')
 def homepage():
-    return render_template('homepage.html')
+    return render_template('html/homepage.html')
 
 @app.route('/perfil')
 def perfil():
